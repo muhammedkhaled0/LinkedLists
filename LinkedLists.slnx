@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="LinkedLists/LinkedLists.vcxproj" Id="32a6d6c5-e12b-4e03-880b-9bdbc9bd5e97" />
+</Solution>
